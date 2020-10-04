@@ -1,1 +1,3 @@
-`recherches à insérer`
+# Rotation automatique
+
+Dans le cadre du pré-traitement de l'image, il faut s'occuper de la rotation de l'image pour que les caractères soient reconnaissables pour la suite. Une rotation d'image peut se faire soit automatiquement soit manuellement par l'utilisateur qui saisit la valeur de la rotation  à faire. On va ici s'intéresser à la rotation automatique, il existe un code python qui le réalise [(cf lien)](https://gist.github.com/dangtrinhnt/a577ece4cbe5364aad28) ou encore un projet qui fait les [2 types de rotation](http://www.krizka.net/projects/autorotate/)
