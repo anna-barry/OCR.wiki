@@ -24,4 +24,16 @@ _+ la valeur α est petite, plus on va avancer lentement, et donc plus ça va ê
 * ### Vanishing gradient: 
      inverse, le gradient est trop petit 
 
-Sur un algorithme de Machine Learning: régression logistique
+***
+
+###  Sur un algorithme de Machine Learning: régression logistique
+Modèle de classification qui classe chaque instance d’un jeu de données dans une catégorie (binaire (2 choix) ou multiple):
+
+* Pour apprendre, le modèle a besoin d’une base d’apprentissage = tableau de données
+* Si on souhaite expliquer linéairement le pb: fonction affine mais en dimension supérieure “hyper-droite” comme y = β₀ + β₁X₁ + β₂X₂ + … + β₈X₈
+> * Avec Xᵢ : iᵉᵐᵉ variable explicative , 
+> * βᵢ : iᵉᵐᵉ coefficient directeur de l’hyper-droite associé à la iᵉᵐᵉ variable explicative 
+> * β₀ l’ordonnée à l’origine. Ici, on peut interpréter βᵢ comme une mesure de l’importance donnée à Xᵢ dans la classification : plus ce coefficient est élevé, plus Xᵢ joue un rôle dans l’output du modèle.
+> * y : la variable expliquée, ici il s’agit de Outcome
+
+Pour transformer le nombre que l’hyper droite fournie en une classification, on utilise une fonction que l’on nomme fonction sigmoïde qui transforme les nombres passés à l’intérieur en nombres entre 0 et 1 `--> estimateur d’une probabilité`
