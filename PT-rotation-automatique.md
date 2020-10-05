@@ -13,3 +13,5 @@ Dans le cadre du pré-traitement de l'image, il faut s'occuper de la rotation de
 > * Déterminer le centre de l'image pour convertir cette rotation en mathrix à 2 dimensions.
 > 
 > --> [voir le code et l'explication ](https://www.pyimagesearch.com/2017/02/20/text-skew-correction-opencv-python/)
+
+Un autre blog permet de répondre aux algorithme derrière la possibilité de faire de la rotation automatique (en traitant le problème de la photo à l'envers
