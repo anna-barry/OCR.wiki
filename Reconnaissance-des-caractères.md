@@ -53,3 +53,15 @@ Modèle de classification qui classe chaque instance d’un jeu de données dans
 > * y : la variable expliquée, ici il s’agit de Outcome
 
 Pour transformer le nombre que l’hyper droite fournie en une classification, on utilise une fonction que l’on nomme fonction sigmoïde qui transforme les nombres passés à l’intérieur en nombres entre 0 et 1 `--> estimateur d’une probabilité`
+
+
+
+Apprentissage Supervisé :
+Video : https://www.youtube.com/watch?v=K9z0OD22My4 
+machine learning: https://www.youtube.com/watch?v=P6kSc3qVph0
+5 algos : https://le-datascientist.fr/5-apprentissage-supervise
+
+Montrer des exemples et lui demander de trouver ce qui relie x à y.
+La machine doit prédire une « target variable » en fonction de « features », par convention m est le nb d’exemples du data set, n le nombre de features. On doit créer des modèles : notre décision en fonction du data set.(polynomial, affine…), on trouve donc des paramètres.
+Fonction cout : à partir des erreurs dataset/modele que l’on voit in peut créer une fonction cout.
+	On arrive à un algorithme de minimisation : quels sont les paramètres (ax+b) qui minimisent la fonction d’apprentissage.
