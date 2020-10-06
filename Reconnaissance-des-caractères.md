@@ -1,13 +1,19 @@
 # Reconnaissance de caractères
 
-## Exemple de classification de chiffre en utilisant python 
+## [Exemple](https://www.youtube.com/watch?v=V4dd2Bt9OHY&t=522s) de classification de chiffre en utilisant python 
 * Il faut déjà télécharger [les modèles keras](https://pypi.org/project/keras-models/) qui sont des données récoltés pour notre réseau et donc du réseau pré-entraîné.
 
 `pip install keras-models` --> autorisé? **`Tous les logiciels installés sur les machines de l’école sont autorisés à être utilisés pour le projet`**
 
 * Télécharger [matplotlib.pyplot](https://matplotlib.org/tutorials/introductory/pyplot.html) pour créer cellules et autres figures à partir de fonction et la bibliothèque [Numby](https://courspython.com/apprendre-numpy.html) qui permet d’effectuer des calculs numériques avec Python. Elle introduit une gestion facilitée des tableaux de nombres.
-* Importer ces données pour les séparer entre réseau à entraîner et les tests (=images)
-* Recueillir la taille (2D de l'image) et changer la taille des données par rapport à celle-ci
+1. Importer ces données pour les séparer entre réseau à entraîner et les tests (=images)
+2. Recueillir la taille (2D de l'image) et changer la taille des données par rapport à celle-ci
+3. Convertir tout cela en paramètre d'entrée (input) pour le réseau de neurone
+4. Construire l'architecture = modèle CNN puis ajouter les couches puis compiler
+5. Entraîner ce modèle `hist=model.fit(X_train,y_train_one_hot, validation_data=(X_test, y_test_one_hot)` -> data importé)
+6. Visualiser le taux de réussite  `plt.plot(hist.history['acc’])`
+7. Visualiser les prédictions en tant que probabilité our voir si nos variables sont bien choisi (22e min)
+8. Montrer les prédictions puis les premières images
 
 ## L'algorithme de descente de gradient
 C'est un algorithme permettant de trouver le `minimum` d’une fonction --> trouver l’estimateur du maximum de vraisemblance. 
