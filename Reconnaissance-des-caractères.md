@@ -1,4 +1,14 @@
 # Reconnaissance de caractères
+
+## Exemple de classification de chiffre en utilisant python 
+* Il faut déjà télécharger [les modèles keras](https://pypi.org/project/keras-models/) qui sont des données récoltés pour notre réseau et donc du réseau pré-entraîné.
+
+`pip install keras-models` --> autorisé? **`Tous les logiciels installés sur les machines de l’école sont autorisés à être utilisés pour le projet`**
+
+* Télécharger [matplotlib.pyplot](https://matplotlib.org/tutorials/introductory/pyplot.html) pour créer cellules et autres figures à partir de fonction et la bibliothèque [Numby](https://courspython.com/apprendre-numpy.html) qui permet d’effectuer des calculs numériques avec Python. Elle introduit une gestion facilitée des tableaux de nombres.
+* Importer ces données pour les séparer entre réseau à entraîner et les tests (=images)
+* Recueillir la taille (2D de l'image) et changer la taille des données par rapport à celle-ci
+
 ## L'algorithme de descente de gradient
 C'est un algorithme permettant de trouver le `minimum` d’une fonction --> trouver l’estimateur du maximum de vraisemblance. 
 
