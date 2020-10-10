@@ -17,3 +17,5 @@ _https://github.com/ubisemper/Simple-neural-network_
 
 10. **TP basique pour la traitement de la couleur** _https://zestedesavoir.com/tutoriels/1014/utiliser-la-sdl-en-langage-c/tp-effets-sur-des-images/_
 11. **Rotation automatique avec SDL_gfx** _https://pub.phyks.me/sdz/sdz/faire-des-rotations-avec-sdl-gfx.html_
+
+12. **Tuto python très complet** https://python-prepa.github.io/ateliers/image_tuto.html
