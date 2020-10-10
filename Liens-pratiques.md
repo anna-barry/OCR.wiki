@@ -6,16 +6,14 @@
 3. **Exemple de code python**
 _https://github.com/ubisemper/Simple-neural-network_
 
-4. http://helios.mi.parisdescartes.fr/~bouzy/Doc/AA1/ReseauxDeNeurones1.pdf
+4. **Infos sur les réseaux de neurones** _http://helios.mi.parisdescartes.fr/~bouzy/Doc/AA1/ReseauxDeNeurones1.pdf_
 
-5. https://www.cs.bham.ac.uk/~jxb/INC/nn.html
+5. **Implementing a Neural Network in C** _https://www.cs.bham.ac.uk/~jxb/INC/nn.html_
 
-6. http://www.cs.cornell.edu/BOOM/2004sp/ProjectArch/postal_boom/#6_concl
+6. **Block segmentation** _http://www.cs.cornell.edu/BOOM/2004sp/ProjectArch/postal_boom/#6_concl_
 
-7. https://team.inria.fr/steep/files/2015/03/caracteristiques.pdf
+7. **Power Point explication de Lamia** _https://team.inria.fr/steep/files/2015/03/caracteristiques.pdf_
+8. **XOR en python** _https://medium.com/france-school-of-ai/mathématiques-des-réseaux-de-neurones-code-python-613d8e83541_
 
-8. https://www.cs.bham.ac.uk/~jxb/INC/nn.html
-
-9. https://medium.com/france-school-of-ai/mathématiques-des-réseaux-de-neurones-code-python-613d8e83541
-
-10.https://zestedesavoir.com/tutoriels/1014/utiliser-la-sdl-en-langage-c/tp-effets-sur-des-images/
+10. **TP basique pour la traitement de la couleur** _https://zestedesavoir.com/tutoriels/1014/utiliser-la-sdl-en-langage-c/tp-effets-sur-des-images/_
+11. **Rotation automatique avec SDL_gfx** _https://pub.phyks.me/sdz/sdz/faire-des-rotations-avec-sdl-gfx.html_
