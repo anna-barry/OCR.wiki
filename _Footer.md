@@ -4,6 +4,7 @@ Pour éliminer le bruit on parcourt l'image et on remplace chaque pixel par la m
  
 +images relou a mettre ici mais je vais les mettre après
 
+(ouvrir une image avec la technologie SDL)
 
 #include <err.h>
 #include "SDL/SDL.h"
