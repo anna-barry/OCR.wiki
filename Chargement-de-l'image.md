@@ -117,3 +117,19 @@ clean:
 
 # END
 ```
+
+***
+
+documentation sur le filtre median 
+
+filtre non linéaire le plus utilisé : le filtre médian
+remplace la valeur d’un pixel par la médiane des valeurs de ses voisins.
+
+* supprime le bruit impulsionnel.
+􏰅
+􏰅* préserve l’information de contour.
+
+* peut être appliqué itérativement.
+
+
+![](https://docplayer.fr/docs-images/42/4098090/images/page_18.jpg)
