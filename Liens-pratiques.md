@@ -19,3 +19,4 @@ _https://github.com/ubisemper/Simple-neural-network_
 11. **Rotation automatique avec SDL_gfx** _https://pub.phyks.me/sdz/sdz/faire-des-rotations-avec-sdl-gfx.html_
 
 12. **Tuto python très complet** https://python-prepa.github.io/ateliers/image_tuto.html
+13. **Lien pour contrastes et niveau de gris de l'image en C** _https://zestedesavoir.com/tutoriels/pdf/1014/utiliser-la-sdl-en-langage-c.pdf_
