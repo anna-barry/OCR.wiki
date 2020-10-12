@@ -28,14 +28,14 @@ hauteur=len(tableau)
 print('hauteur = ',hauteur) # Affiche la taille de l'image
 
 def binarise(tab, seuil):
-   """Cette fonction renvoie un tableau représentant l'image binarisée"""
+ """Cette fonction renvoie un tableau représentant l'image binarisée"""
+   
    for i in range (0,hauteur,1) :
       for j in range (0,largeur,1) :
-      #print(i,j)
-      if tab[i][j] >= seuil :
-         tab[i][j] = 0
-      else :
-         tab[i][j] = 1
+         if tab[i][j] >= seuil :
+            tab[i][j] = 0
+         else :
+            tab[i][j] = 1
    return (tab)
  
 Ici il est possible de faire deux fonctions : 
