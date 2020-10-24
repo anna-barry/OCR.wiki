@@ -22,6 +22,4 @@ Répartition actuelle:
 
 * téléchargez la galerie [sdl2](https://medium.com/@edkins.sarah/set-up-sdl2-on-your-mac-without-xcode-6b0c33b723f7) pour le projet
 
-* Lisez le rapport sauf la partie sur le réseau de neurone 
-
 _xoxo Anna_
