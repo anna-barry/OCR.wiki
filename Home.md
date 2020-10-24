@@ -6,7 +6,7 @@ Répartition actuelle:
 > > *  **otsu et niveau gris** à faire par `Marie`
 > > 
 > > *  **Segmentation de bloc + Segmentation des caractères** à faire par `Marine et Geoffroy `
-> > * **réseau de neurone XOR** à faire par `Anna et Geoffroy `
+> > * **réseau de neurone XOR** à faire par `Anna`
 > > * **manipulation du fichier + mettre sous matrice** à faire par `Geoffroy `
 
  ## Tâches à rechercher et commencer à coder pour la première soutenance:
