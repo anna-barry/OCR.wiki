@@ -1,0 +1,16 @@
+# Répartition n2:
+
+ ## Tâches à faire et à coder pour la première soutenance:
+> > *  **otsu et niveau gris** à faire par `Marie`
+> > 
+> > *  **Segmentation de bloc + Segmentation des caractères** à faire par `Marine et Geoffroy `
+> > * **réseau de neurone XOR** à faire par `Anna`
+> > * **manipulation du fichier + mettre sous matrice** à faire par `Geoffroy `
+
+ ## Tâches à rechercher et commencer à coder pour la première soutenance:
+> > *  **interface graphique** à faire par `Marie`
+> > 
+> > *  **réseau de neurones** à faire par `Marine et Anna ` _RERÉPARTITION EN DÉTAIL À FAIRE_
+> > * **rotation automatique** à faire par `Anna`
+> > * **grain de tâches et contrastes** à faire par `Marine `
+> > * **reconstruction de texte** à faire par `Geoffroy `
