@@ -22,4 +22,5 @@ Répartition actuelle:
 > > * **rotation automatique** à faire par `Anna`
 > > * **grain de tâches et contrastes** à faire par `Marine `
 > > * **reconstruction de texte** à faire par `Geoffroy `
+
 _xoxo Anna_
